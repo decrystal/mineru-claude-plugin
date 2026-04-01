@@ -1,0 +1,7 @@
+{
+  "name": "mineru-document-extractor",
+  "version": "1.0.0",
+  "description": "MinerU Document Extractor: Convert PDF, image, and web pages to structured formats (Markdown, HTML, LaTeX, or DOCX) using the MinerU API.",
+  "author": "mineru.net",
+  "mcpServers": ["mineru"]
+}
